@@ -1,0 +1,1956 @@
+.wsmenu body,
+.wsmenu h1,
+.wsmenu h2,
+.wsmenu h3,
+.wsmenu h4,
+.wsmenu h5,
+.wsmenu h6,
+.wsmenu html,
+.wsmenu iframe {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font: inherit;
+	vertical-align: baseline;
+	font-weight: 400;
+	font-size: 12px;
+	line-height: 18px;
+	font-family: Helvetica, sans-serif;
+	-webkit-font-smoothing: subpixel-antialiased;
+	font-smoothing: antialiased;
+	font-smooth: antialiased;
+	-webkit-text-size-adjust: 100%;
+	-ms-text-size-adjust: 100%;
+	-webkit-font-smoothing: subpixel-antialiased;
+	font-smoothing: subpixel-antialiased;
+	font-smooth: subpixel-antialiased
+}
+
+.wsmenu .cl,
+.wsmenu:after,
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li:after {
+	clear: both
+}
+
+.wsmenu img,
+embed,
+object,
+video {
+	border: 0;
+	max-width: 100%
+}
+
+.wsmenu a:focus {
+	outline: 0
+}
+
+.wsmenu:after,
+.wsmenu:before,
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li:after,
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li:before {
+	content: "";
+	display: table
+}
+
+.headerfull {
+	width: 100%;
+	height: 60px;
+	position: relative;
+	-webkit-box-shadow: 0 0 4px rgba(0, 0, 0, .16);
+	-moz-box-shadow: 0 0 4px rgba(0, 0, 0, .16);
+	box-shadow: 0 0 4px rgba(0, 0, 0, .16)
+}
+
+.smllogo {
+	padding: 9px 0 0 16px;
+	margin: 0;
+	float: left;
+	width: 6%
+}
+
+.smllogo a {
+	display: block;
+	float: left;
+	padding: 0
+}
+
+.wsmain {
+	width: 100%;
+	margin: 0 auto;
+	padding: 0 25px;
+	max-width: 1300px
+}
+
+.wsmenu {
+	display: block
+}
+
+.wsmenu>.wsmenu-list {
+	text-align: left;
+	margin: 0 auto;
+	width: 100%;
+	display: flex;
+	padding: 0
+}
+
+.wsmenu>.wsmenu-list>li {
+	display: flex;
+	align-items: center;
+	float: none;
+	padding: 0;
+	margin: 0 12px 0 0;
+	position: relative;
+}
+
+.wsmenu>.wsmenu-list>li>.navtext, .wsmenu>.wsmenu-list>li>a {
+    padding: 8px 30px;
+    line-height: normal;
+    text-decoration: none;
+    position: relative;
+    color: #292e33;
+    font-size: 16px;
+    text-align: center;
+    display: block;
+    text-transform: uppercase;
+    border-radius: 20px;
+}
+
+.wsmenu>.wsmenu-list>li.has-children>a::after {
+    content: "\f0d7";
+    font-family: 'Font Awesome 6 Pro';
+    font-weight: 900;
+    color: #8c92a1;
+    margin-left: 10px;
+    font-size: 16px;
+}
+
+
+
+/* ===============================
+   HEADER CONTAINER
+================================ */
+
+.tanks-main-header {
+    background: #0096ff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.tanks-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* ===============================
+   NAVIGATION STRUCTURE
+================================ */
+
+.tanks-navigation {
+    width: 100%;
+    position: relative;
+}
+
+.tanks-menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.tanks-menu-list > li {
+    position: relative;
+}
+
+/* ===============================
+   TOP LEVEL LINKS
+================================ */
+
+.tanks-menu-list > li > a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 18px 12px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 300;
+    text-decoration: none;
+    white-space: nowrap;
+    line-height: 1;
+    transition: background-color 0.2s ease;
+}
+
+.tanks-menu-list > li > a:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* ===============================
+   DROPDOWN INDICATOR
+================================ */
+
+.has-dropdown {
+    display: flex;
+    align-items: center;
+}
+
+.dropdown-toggle {
+    margin-left: 4px;
+    font-size: 11px;
+    color: #ffffff;
+    pointer-events: none;
+}
+
+/* ===============================
+   DROPDOWN MENU
+================================ */
+
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    background: #ffffff;
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.25s ease;
+    z-index: 999;
+}
+
+.submenu li a {
+    display: block;
+    padding: 10px 18px;
+    font-size: 14px;
+    color: #333333;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.submenu li a:hover {
+    background-color: #f2f6fa;
+}
+
+/* Show dropdown on hover */
+.has-dropdown:hover > .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+.rv-tanks > a::before {
+    background-image: url("assets/images/menu/rv-tanks.png");
+}
+
+.boat-tanks > a::before {
+    background-image: url("assets/images/menu/boat-tanks.png");
+}
+
+.chemical-plating-tanks > a::before {
+    background-image: url("assets/images/menu/chemical-plating-tanks.png");
+}
+
+.vertical-storage-tanks > a::before {
+    background-image: url("assets/images/menu/vertical-storage-tanks.png");
+}
+
+.fittings-accessories > a::before {
+    background-image: url("assets/images/menu/fittings-accessories.png");
+}
+
+.hydroponic-tanks > a::before {
+    background-image: url("assets/images/menu/hydroponic-tanks.png");
+}
+
+.dual-containment-tank > a::before {
+    background-image: url("assets/images/menu/dual-containment-tank.png");
+}
+
+.auto-detail-tanks > a::before {
+    background-image: url("assets/images/menu/auto-detail-tanks.png");
+}
+.list-inline a {
+    font-size: 16px;
+    color: #292e33;
+}
+
+.header-meta h4{
+	margin: 0;
+	font-size: 18px;
+	text-transform: uppercase;
+}
+.header-meta a{
+	margin: 0;
+	font-size: 25px;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+
+.header-call {
+  flex: 0 0 auto;
+}
+
+.header-meta a {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  text-decoration: none;
+}
+
+/* Search */
+.header-search {
+  flex: 1;
+}
+
+.search-pill {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.search-pill input {
+  flex: 1;
+  border: none;
+  padding: 12px 16px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-pill button {
+  border: none;
+  background: #0096ff;
+  color: #fff;
+  padding: 12px 30px;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 20px;
+}
+
+/* Right actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+/* Download button */
+.download-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #000;
+}
+
+.pdf-icon {
+  width: 28px;
+}
+
+.dwnld p {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.text-red {
+  color: #c62828;
+  font-weight: 600;
+}
+
+
+
+.wsmenu>.wsmenu-list>li.active>a,
+.wsmenu>.wsmenu-list>li>.active.navtext:hover,
+.wsmenu>.wsmenu-list>li>.navtext:hover,
+.wsmenu>.wsmenu-list>li>a:hover {
+	color: #0096ff;
+}
+
+
+
+.wsmenu>.wsmenu-list>li>.navtext>span {
+	display: block;
+	font-size: 11px;
+	text-align: left;
+	white-space: nowrap;
+	width: 100%;
+	line-height: 16px
+}
+
+.wsmenu>.wsmenu-list>li>.navtext>span+span {
+	white-space: nowrap;
+	font-size: 12px;
+	font-weight: 700
+}
+
+.wsmenu>.wsmenu-list>li a.active .arrow:after,
+.wsmenu>.wsmenu-list>li a:hover .arrow:after,
+.wsmenu>.wsmenu-list>li:hover>a .arrow:after {
+	border-top-color: #b3b3b3
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar {
+	width: 40%;
+	float: left;
+	padding-left: 15px
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar>.topmenusearch {
+	float: right;
+	width: 100%;
+	height: 42px;
+	position: relative;
+	margin: 9px 0 0
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar>.topmenusearch>.searchicon {
+	-webkit-transition: .7s;
+	-moz-transition: .7s;
+	-o-transition: .7s;
+	transition: .7s
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar>.topmenusearch>input {
+	width: 100%;
+	position: relative;
+	float: right;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	border: 0;
+	padding: 0;
+	margin: 0;
+	text-indent: 15px;
+	font-size: 12px;
+	height: 42px;
+	z-index: 2;
+	outline: 0;
+	color: #7d7d7d;
+	-webkit-transition: .7s;
+	-moz-transition: .7s;
+	-o-transition: .7s;
+	transition: .7s;
+	-webkit-border-radius: 2px;
+	-moz-border-radius: 2px;
+	border-radius: 2px
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar>.topmenusearch>input:focus~.btnstyle {
+	color: #fff;
+	opacity: .9
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar>.topmenusearch>input:focus~.searchicon {
+	opacity: 1;
+	z-index: 3;
+	color: #fff
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar>.topmenusearch>.btnstyle {
+	top: 0;
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	width: 49px;
+	line-height: 30px;
+	cursor: pointer;
+	color: #fff;
+	z-index: 1000;
+	border: 0 solid;
+	-webkit-transition: .7s;
+	-moz-transition: .7s;
+	-o-transition: .7s;
+	transition: .7s;
+	-webkit-border-radius: 0px 2px 2px 0px;
+	-moz-border-radius: 0 2px 2px 0;
+	border-radius: 0 2px 2px 0
+}
+
+.wsmenu>.wsmenu-list>li.wssearchbar>.topmenusearch>.btnstyle>i {
+	line-height: 38px;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	color: #9c9c9c
+}
+
+.wsmenu>.wsmenu-list>li>ul.sub-menu {
+    position: absolute;
+    top: 101%;
+    z-index: 1000;
+    margin: 0;
+    padding: 0;
+    min-width: 260px;
+	border-radius: 10px;
+    background-color: #0096ff;
+    border: 1px solid #0096ff;
+}
+
+.wsarrow::before {
+    font-family: 'Font Awesome 6 Pro';
+    content: "\f0d7";
+    font-weight: 900;
+    color: #8c92a1;
+    font-size: 16px;
+    margin-left: 4px;
+}
+
+.wsmenu>.wsmenu-list>li>ul.sub-menu>li {
+	position: relative;
+	margin: 0;
+	padding: 0;
+	display: block
+}
+
+.wsmenu>.wsmenu-list>li>ul.sub-menu>li>a {
+    background-image: none;
+    color: #fff;
+    border-right: 0px solid;
+    text-align: left;
+    display: block;
+    line-height: 22px;
+    padding: 11px 20px;
+    text-transform: none;
+    font-size: 16px;
+    letter-spacing: normal;
+	text-decoration: none;
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li:hover a,
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li:hover>a,
+.wsmenu>.wsmenu-list>li>ul.sub-menu>li>a:hover {
+	text-decoration: none;
+	color: #fff;
+}
+
+.wsmenu>.wsmenu-list>li>ul.sub-menu>li>a>i {
+	margin-right: 9px;
+	font-size: 14px
+}
+
+.wsmenu>.wsmenu-list>li.wsshopmyaccount {
+	float: right
+}
+
+.wsmenu>.wsmenu-list>li.wsshopmyaccount>a {
+	display: block;
+	padding: 0 24px;
+	line-height: 59px;
+	text-decoration: none;
+	position: relative
+}
+
+.wsmenu>.wsmenu-list>.wsshopmyaccount>a i {
+	display: inline-block;
+	font-size: 13px;
+	line-height: inherit;
+	margin-right: 11px;
+	vertical-align: middle
+}
+
+.wsmenu>.wsmenu-list>li.wscarticon {
+	float: right;
+	clear: right
+}
+
+.wsmenu>.wsmenu-list>li.wscarticon>a {
+	display: block;
+	color: #828181;
+	padding: 0 26px 0 22px;
+	line-height: 59px;
+	text-decoration: none;
+	position: relative
+}
+
+.hometext,
+.wsmenu .wsmenu-click02,
+.wsmenu .wsmenu-click03,
+.wsmenu>.wsmenu-list>li.wscarticon .hidetxt,
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>a i,
+.wsmobileheader {
+	display: none
+}
+
+.wsmenu>.wsmenu-list>li.wscarticon a {
+	padding: 0 27px 0 23px;
+	text-align: center;
+	border-left: 1px solid rgba(0, 0, 0, .1);
+	border-right: 1px solid rgba(0, 0, 0, .1)
+}
+
+.wsmenu>.wsmenu-list>li.wscarticon a i {
+	font-size: 16px
+}
+
+.wsmenu>.wsmenu-list>li.wscarticon em.roundpoint {
+	position: absolute;
+	top: 14px;
+	right: 21px;
+	width: 17px;
+	height: 17px;
+	background-color: #da4b38;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	border-radius: 50%;
+	font-size: 9px;
+	text-align: center;
+	font-style: normal;
+	line-height: 16px;
+	color: #fff
+}
+
+.wsmenu>.wsmenu-list>li.wscarticon i {
+	display: inline-block;
+	font-size: 13px;
+	line-height: inherit;
+	margin-right: 2px;
+	color: #7b7b7b
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing {
+	width: 100%;
+	text-align: left;
+	margin: 0;
+	padding: 0;
+	position: absolute;
+	top: 100%;
+	background-color: #f8f8f8;
+	left: 0;
+	border-bottom: 2px solid #376cb7;
+	border-top: 0 solid;
+	z-index: 101
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp {
+	width: 100%;
+	display: block;
+	position: relative;
+	background-color: #fff
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing.wtsdepartmentmenu {
+	background: #fff;
+	border-bottom: 13px solid #fff
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem {
+	display: block;
+	margin: 0;
+	padding: 0;
+	font-size: 12px
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li {
+	width: 100%;
+	list-style: none
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>a {
+	display: block;
+	padding: 16px 30px;
+	font-size: 22px;
+	color: #838383;
+	border-bottom: 0 solid #e5e5e5;
+	width: 23%;
+	float: left;
+	position: relative;
+	border-left: 0 solid #fff;
+	background-color: #fff;
+	font-weight: 500;
+	text-transform: uppercase
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li.wsshoplink-active>a {
+	color: #2cb5e1
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li.wsshoplink-active>a i {
+	display: inline-block;
+	color: #2cb5e1
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>a>i {
+	color: #848484;
+	margin-right: 5px;
+	text-align: center;
+	width: 24px;
+	font-size: 16px
+}
+
+.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>.wstitemright {
+	opacity: 0;
+	visibility: hidden;
+	position: absolute;
+	right: 0;
+	top: 0;
+	background-color: #f7f7f7;
+	color: #000;
+	display: block;
+	float: left;
+	padding: 10px 30px;
+	width: 77%;
+	height: 100% !important
+}
+
+.wsmenu-list>li:hover>.wtsbrandmenu>.wsshoptabingwp>.wstabitem02>li.wsshoplink-active>.wstbrandbottom,
+.wsmenu>.wsmenu-list>li:hover>.wsshoptabing>.wsshopwp>.wstabitem>li.wsshoplink-active>.wstitemright {
+	opacity: 1;
+	visibility: visible
+}
+
+.carousel-caption {
+	width: 100%;
+	display: block;
+	text-align: center;
+	right: 0;
+	left: 0;
+	margin: 0;
+	padding: 0;
+	bottom: 0
+}
+
+.carousel-caption h3 {
+	width: 100%;
+	display: block;
+	padding: 7px 0;
+	background-color: rgba(0, 0, 0, .5)
+}
+
+.wsmenu>.wsmenu-list>li .wstbootslider {
+	float: right;
+	margin-top: 30px
+}
+
+.wsmenu>.wsmenu-list>li .wstmegamenucolr {
+	display: block;
+	float: right;
+	margin-top: 8px
+}
+
+.wsmenu>.wsmenu-list>li .wstheading {
+	width: 100%;
+	display: block;
+	padding: 20px 0 24px;
+	font-size: 22px;
+	font-weight: 500;
+	color: #2cb5e1;
+	border-bottom: 0 solid #d9d9d9;
+	margin-bottom: 12px;
+	text-transform: uppercase
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy01 {
+	padding: 0 0 8px;
+	margin: 0
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy01 li {
+	width: 50%;
+	float: left;
+	line-height: 23px;
+	font-size: 14px;
+	list-style: none;
+	padding: 0 0 0 24px;
+	margin: 0 0 20px;
+	position: relative
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy01 li:before {
+	content: "\f101";
+	font-weight: 900;
+	font-family: "Font Awesome 6 Free";
+	color: #2cb5e1;
+	position: absolute;
+	left: 0;
+	top: 1px;
+	font-size: 15px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy01 li a {
+	color: #000;
+	font-size: 20px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy01 li a:hover {
+	color: #2cb5e1;
+	text-decoration: none
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy02 {
+	padding: 5px 0 10px;
+	margin: 0;
+	text-align: left
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy02 li {
+	width: 100%;
+	list-style: none;
+	line-height: 25px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy02 li a,
+.wsmenu>.wsmenu-list>li .wstliststy03 li a,
+.wsmenu>.wsmenu-list>li .wstliststy04 li a,
+.wsmenu>.wsmenu-list>li .wstliststy05 li a,
+.wsmenu>.wsmenu-list>li .wstliststy06 li a {
+	color: #6e6e6e;
+	font-size: 12px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy02 li a:hover,
+.wsmenu>.wsmenu-list>li .wstliststy03 li a:hover,
+.wsmenu>.wsmenu-list>li .wstliststy04 li a:hover,
+.wsmenu>.wsmenu-list>li .wstliststy05 li a:hover,
+.wsmenu>.wsmenu-list>li .wstliststy06 li a:hover {
+	color: #000;
+	text-decoration: none
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy02 li.wstheading {
+	line-height: normal;
+	padding-left: 0;
+	margin-top: 0;
+	text-transform: none
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy02 li a .wstcount,
+.wsmenu>.wsmenu-list>li .wstliststy04 li a .wstcount,
+.wsmenu>.wsmenu-list>li .wstliststy05 li a .wstcount,
+.wsmenu>.wsmenu-list>li .wstliststy06 li a .wstcount {
+	font-size: 10px;
+	color: #adadad
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy06 li.wstheading {
+	padding-left: 0;
+	line-height: normal
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy06 {
+	padding: 0;
+	margin: 0
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy06 li {
+	width: 100%;
+	list-style: none;
+	line-height: 24px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy03 {
+	width: 100%;
+	padding: 0 0 8px;
+	margin: 0
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy03 li {
+	width: 33.33%;
+	float: left;
+	line-height: 23px;
+	font-size: 14px;
+	list-style: none;
+	padding: 0;
+	margin: 0
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy04 {
+	padding: 14px 0 0;
+	margin: 0
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy04 li,
+.wsmenu>.wsmenu-list>li .wstliststy05 li {
+	width: 100%;
+	list-style: none;
+	line-height: 22px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy04 li.wstheading {
+	line-height: normal;
+	text-align: center;
+	padding: 12px 0;
+	font-size: 13px;
+	margin-bottom: 12px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy05 {
+	padding: 10px 0 0;
+	margin: 0
+}
+
+.wsmenu>.wsmenu-list>li .wstmegamenucolr03 {
+	padding-top: 10px;
+	padding-left: 20px
+}
+
+.wsmenu>.wsmenu-list>li .wstliststy05 li.wstheading {
+	line-height: normal
+}
+
+.wsmenu>.wsmenu-list>li .wstmorebtn {
+	border-radius: 2px;
+	color: #9b9b9b;
+	display: inline-block;
+	float: right;
+	font-size: 10px;
+	font-weight: 400;
+	letter-spacing: 0;
+	padding: 1px 7px;
+	text-align: right;
+	text-transform: none
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag {
+	height: 18px;
+	line-height: 18px;
+	text-align: center;
+	font-size: 11px;
+	color: #fff;
+	border-radius: 2px;
+	position: relative;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: 400;
+	padding: 1px 6px;
+	margin-left: 6px;
+	text-transform: none;
+	letter-spacing: -0px
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag:after {
+	-moz-border-bottom-colors: none;
+	-moz-border-left-colors: none;
+	-moz-border-right-colors: none;
+	-moz-border-top-colors: none;
+	border-image: none;
+	border-style: solid;
+	border-width: 3px;
+	content: "";
+	left: -6px;
+	margin-top: 0;
+	position: absolute;
+	top: 4px;
+	z-index: 1
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.redtag {
+	background-color: #fe7b8f
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.redtag:after {
+	border-color: transparent #fe7b8f transparent transparent
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.greentag {
+	background-color: #00c853
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.greentag:after {
+	border-color: transparent #00c853 transparent transparent
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.bluetag {
+	background-color: #4fc3f7
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.bluetag:after {
+	border-color: transparent #4fc3f7 transparent transparent
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.orangetag {
+	background-color: #fe7000
+}
+
+.wsmenu>.wsmenu-list>li .wstmenutag.orangetag:after {
+	border-color: transparent #fe7000 transparent transparent
+}
+
+.wsmenu>.wsmenu-list>li .kitchenmenuimg {
+	background-image: url(../images/kitchen-menu-img.png);
+	background-position: bottom right;
+	background-repeat: no-repeat
+}
+
+.wsmenu>.wsmenu-list>li .computermenubg {
+	background-image: url(../images/computer-menu-img.png);
+	background-position: bottom right;
+	background-repeat: no-repeat
+}
+
+.wsmenu>.wsmenu-list>li .wstpngsml {
+	padding-left: 18px
+}
+
+.wsmenu>.wsmenu-list>li .wstfullwtag {
+	width: 100%;
+	display: block;
+	border-bottom: 1px solid #e5e5e5;
+	background-color: #f5f5f5
+}
+
+.wsmenu>.wsmenu-list>li .wstbrandbottom {
+	width: 100%;
+	background-color: #fff;
+	display: block;
+	opacity: 0;
+	position: absolute;
+	right: 0;
+	visibility: hidden;
+	padding: 9px 6px
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02 {
+	width: 100%;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+	display: table
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02>li {
+	display: table-cell;
+	list-style: none;
+	text-align: center
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02>li>a {
+	display: block;
+	padding: 14px 0;
+	font-size: 13px;
+	color: #717171;
+	background-color: #f5f5f5;
+	border-bottom: 1px solid #e5e5e5;
+	position: relative
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02>.wsshoplink-active>a:after {
+	position: absolute;
+	content: '';
+	top: 42px;
+	right: 50%;
+	width: 13px;
+	height: 13px;
+	transform: rotate(225deg);
+	-webkit-transform: rotate(225deg);
+	-moz-transform: rotate(225deg);
+	-o-transform: rotate(225deg);
+	-ms-transform: rotate(225deg);
+	border-right: 1px solid #dbdbdb;
+	border-bottom: 1px solid #dbdbdb;
+	z-index: 100;
+	background-color: #fff
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02>.wsshoplink-active>a {
+	text-decoration: none;
+	-webkit-border-radius: 4px 0px 0px 4px;
+	-moz-border-radius: 4px 0 0 4px;
+	border-radius: 4px 0 0 4px;
+	background-color: #f5f5f5;
+	color: #333
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02>.wsshoplink-active>a>i {
+	opacity: 1
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02>li:hover a {
+	text-decoration: none;
+	-webkit-border-radius: 4px 0px 0px 4px;
+	-moz-border-radius: 4px 0 0 4px;
+	border-radius: 4px 0 0 4px
+}
+
+.wsmenu>.wsmenu-list>li .wstabitem02>li>a i {
+	margin-right: 5px;
+	text-align: center;
+	width: 25px;
+	font-size: 17px;
+	opacity: .5
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor01 {
+	color: #424242
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor02 {
+	color: #00bcf2
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor03 {
+	color: #00aff0
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor04 {
+	color: #003087
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor05 {
+	color: #a82400
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor06 {
+	color: #f30
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor07 {
+	color: #7ac142
+}
+
+.wsmenu>.wsmenu-list>li .brandcolor08 {
+	color: #ef4056
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu {
+	width: 100%;
+	left: 0;
+	position: absolute;
+	top: 100%;
+	color: #000;
+	z-index: 1000;
+	margin: 0;
+	text-align: left;
+	padding: 35px 20px;
+	font-size: 15px;
+	border: 1px solid #eee;
+	background-color: #fff
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu .title {
+	border-bottom: 1px solid #ccc;
+	padding: 9px 5px 9px 0;
+	font-size: 17px;
+	color: #424242;
+	margin: 0 0 7px;
+	text-align: left;
+	height: 39px
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu .link-list li {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    padding-left: 32px;
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu .link-list li a {
+    line-height: 16px;
+    border-right: 0;
+    text-align: left;
+    padding: 2px 0;
+    background: #fff;
+    display: block;
+    color: #242424;
+    font-size: 16px;
+    position: relative;
+    padding-left: 15px;
+}
+.wsmenu>.wsmenu-list>li>.wsmegamenu .link-list li a:before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    position: absolute;
+    background-color: #3c5ca4;
+    border-radius: 100%;
+    top: 6px;
+    bottom: auto;
+    left: 0;
+    right: auto;
+    margin: auto;
+}
+.wsmenu>.wsmenu-list>li>.wsmegamenu li a:hover {
+	color: #ff4f02;
+	background: 0 0;
+	text-decoration: none
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu .link-list li i {
+	font-size: 11px
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu li i {
+	margin-right: 5px;
+	text-align: center;
+	width: 18px
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu .mrgtop {
+	margin-top: 15px
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu .show-grid div {
+	padding-bottom: 10px;
+	padding-top: 10px;
+	background-color: #dbdbdb;
+	border: 1px solid #e7e7e7;
+	color: #6a6a6a;
+	margin: 2px 0;
+	font-size: 13px
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu.halfmenu {
+	width: 40%;
+	right: auto;
+	left: auto
+}
+
+.wsmenu>.wsmenu-list>li>.wsmegamenu.halfdiv {
+	width: 35%;
+	right: 0;
+	left: auto
+}
+
+.overlapblackbg {
+	opacity: 0;
+	visibility: hidden
+}
+
+.wsmenu .wsmenu-click {
+    position: relative;
+    font-size: 17px;
+    margin-left: 8px;
+	display: none;
+}
+
+@media only screen and (max-width:991px) {
+
+	body.wsactive,
+	html {
+		overflow: hidden
+	}
+
+	.wsmenu>.wsmenu-list,
+	.wsmobileheader {
+		text-align: center;
+		-webkit-transition: .25s ease-in-out;
+		-moz-transition: .25s ease-in-out;
+		-o-transition: .25s ease-in-out;
+		-ms-transition: .25s ease-in-out
+	}
+
+	body,
+	html {
+		height: 100%
+	}
+
+	html {
+		-webkit-overflow-scrolling: touch
+	}
+
+	body {
+		overflow-y: auto;
+		overflow-x: hidden
+	}
+
+	.smllogo,
+	.wsmenu>.wsmenu-list>li.wssearchbar,
+	.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>a i,
+	.wsmenu>.wsmenu-list>li>a .wsarrow:after,
+	.wsmobileheader .wssearch i.wsclosesearch,
+	.wsmobileheader .wssearch.wsopensearch i.wsopensearch,
+	.wstabitem02>.wsshoplink-active>a:after {
+		display: none
+	}
+
+	.wsmain {
+		margin: 0;
+		background-color: transparent
+	}
+
+	.wsmenu {
+		width: 100%;
+		background: rgba(0, 0, 0, 0);
+		left: 0;
+		overflow-y: hidden;
+		padding: 0;
+		top: 0;
+		visibility: hidden;
+		position: fixed;
+		margin: 0;
+		border-left: none;
+		height: 100%;
+	}
+
+	.wsmenu>.wsmenu-list {
+        height: auto;
+        min-height: 100%;
+        width: 260px;
+        padding-bottom: 0;
+        margin-left: -260px;
+        display: block;
+        transition: .25s ease-in-out;
+        position: static;
+        background-color: #fff;
+    }
+
+	.wsmenu>.wsmenu-list>li {
+		width: 100%;
+		display: block;
+		float: none;
+		border-right: none;
+		background-color: transparent;
+		position: relative;
+		white-space: inherit
+	}
+
+	@supports (-webkit-overflow-scrolling:touch) {
+		.wsmenu>.wsmenu-list>li:last-child {
+			padding-bottom: 110px
+		}
+	}
+
+	.wsmenu>.wsmenu-list>li>a {
+		padding: 9px 32px 9px 18px;
+		font-size: 14px;
+		text-align: left;
+		border-right: 0px solid;
+		background-color: transparent;
+		line-height: 25px;
+		border-bottom: 1px solid #e9e9e9;
+		position: static;
+		border-radius: 0;
+	}
+
+	.wsmenu>.wsmenu-list>li.wscarticon a,
+	.wsmenu>.wsmenu-list>li.wsshopmyaccount>a,
+	.wsmenu>.wsmenu-list>li>.navtext {
+		padding-left: 18px
+	}
+
+	.wsmenu>.wsmenu-list>li>a>i {
+		font-size: 16px;
+		color: #bfbfbf
+	}
+
+	.wsmenu>.wsmenu-list>li.wscarticon a i {
+		margin-right: 7px;
+		font-size: 15px
+	}
+
+	.wsmenu>.wsmenu-list>li.wscarticon em.roundpoint {
+		display: inline-block;
+		right: auto;
+		left: 27px
+	}
+
+	.wsmenu>.wsmenu-list>li:hover>a {
+		background-color: rgba(0, 0, 0, .08);
+		text-decoration: none
+	}
+
+	.mobiletext,
+	.wsmenu>.wsmenu-list>li.wscarticon .hidetxt,
+	.wsmenu>.wsmenu-list>li>a>.hometext {
+		display: inline-block
+	}
+
+	.wsmenu>.wsmenu-list>li.wscarticon,
+	.wsmenu>.wsmenu-list>li.wsshopmyaccount {
+		float: none
+	}
+
+	.wsmenu>.wsmenu-list>li.wscarticon a {
+		text-align: left;
+		font-size: 13px
+	}
+
+	.wsmenu>.wsmenu-list>li>ul.sub-menu {
+		display: none;
+		position: relative;
+		top: 0;
+		background-color: rgb(8 34 79);
+		border-bottom:1px solid #082454;
+		padding: 0;
+		opacity: 1;
+		visibility: visible;
+		-webkit-transform: none;
+		-moz-transform: none;
+		-ms-transform: none;
+		-o-transform: none;
+		transform: none;
+		-webkit-transition: inherit;
+		-moz-transition: inherit;
+		transition: inherit;
+		-webkit-transform-style: flat
+	}
+
+	.wsmenu>.wsmenu-list>li>ul.sub-menu>li>a {
+        line-height: 20px;
+        font-size: 15px;
+        padding: 11px 0 10px 22px;
+        border-bottom: 1px solid rgba(0, 0, 0, .13);
+    }
+
+	.wsmenu>.wsmenu-list>li>ul.sub-menu>li span+a {
+		padding-right: 30px
+	}
+
+	.wsmenu>.wsmenu-list>li>ul.sub-menu>li>a:hover {
+		background-color: #e7e7e7;
+		color: #666;
+		text-decoration: underline
+	}
+
+	.wsmenu>.wsmenu-list>li>ul.sub-menu li:hover>a {
+		background-color: #e7e7e7;
+		color: #666
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsmegamenu {
+		background-color: #fff;
+		color: #666;
+		display: none;
+		position: relative;
+		top: 0;
+		padding: 8px 0;
+		border: 0 solid;
+		opacity: 1;
+		visibility: visible;
+		transform: none;
+		-o-transform: none;
+		-moz-transform: none;
+		-webkit-transform: none;
+		border-bottom: 1px solid rgba(0, 0, 0, .13);
+		-webkit-transform-style: flat
+	}
+
+	.wsmenu>.wsmenu-list>li .wstbrandbottom,
+	.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>.wstitemright {
+		position: static;
+		min-height: inherit;
+		display: none;
+		border-bottom: 1px solid rgba(0, 0, 0, .13);
+		visibility: visible;
+		top: 0;
+		opacity: 1
+	}
+
+	.wsmenu>.wsmenu-list>li .wstliststy03 li,
+	.wsmenu>.wsmenu-list>li>.wsmegamenu.halfmenu {
+		width: 100%
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li {
+		position: relative
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>a {
+		width: 100%;
+		margin: 0;
+		float: none;
+		font-size: 12px;
+		padding: 14px 11px;
+		font-weight: 700
+	}
+
+	.wsmenu>.wsmenu-list>li .wstheading {
+		font-weight: 400;
+		padding-right: 0
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>.wstitemright {
+		width: 100%;
+		padding: 10px 0;
+		background-color: #fff
+	}
+
+	.wsmenu>.wsmenu-list>li .wstbootslider,
+	.wsmenu>.wsmenu-list>li .wstmegamenucolr {
+		width: auto
+	}
+
+	.wsmenu>.wsmenu-list>li .wstliststy01>li {
+		width: 100%;
+		margin: 0 0 3px
+	}
+
+	.wsmenu>.wsmenu-list>li .wstliststy02 {
+		width: 100%;
+		padding: 0;
+		margin: 0 0 15px
+	}
+
+	.wsmenu>.wsmenu-list>li .wstliststy05 {
+		width: 100%;
+		padding: 0;
+		margin-bottom: 10px
+	}
+
+	.wsmenu>.wsmenu-list>li .computermenubg,
+	.wsmenu>.wsmenu-list>li .kitchenmenuimg {
+		background-image: none
+	}
+
+	.wsmenu>.wsmenu-list>li .wstbrandbottom {
+		width: 100%;
+		padding: 10px 5px 15px
+	}
+
+	.wsmenu>.wsmenu-list>li .wstabitem02,
+	.wsmobileheader .wssearch.wsopensearch .wssearchform {
+		display: block
+	}
+
+	.wsmenu>.wsmenu-list>li .wstabitem02>li {
+		position: relative;
+		text-align: left;
+		display: block
+	}
+
+	.wsmenu>.wsmenu-list>li .wstabitem02>li>a {
+		padding: 13px 11px;
+		background-color: #fff
+	}
+
+	.wsmenu>.wsmenu-list>li .wstheading {
+		padding-left: 0
+	}
+
+	.wsmenu-list>li>.navtext {
+		margin: 0
+	}
+
+	.wsmenu .wsmenu-list>li .wsshoptabingwp {
+		background-color: #fff;
+		padding-left: 0;
+		padding-right: 0
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsshoptabing {
+		background-color: #fff;
+		color: #666;
+		display: none;
+		position: relative;
+		top: 0;
+		padding: 0;
+		border: 0 solid;
+		opacity: 1;
+		visibility: visible;
+		transform: none;
+		-o-transform: none;
+		-moz-transform: none;
+		-webkit-transform: none;
+		-webkit-transform-style: flat
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem {
+		width: 100%;
+		background-color: #fff
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>a:after {
+		border: none
+	}
+
+	.wsmobileheader {
+		width: 100%;
+		display: block;
+		position: fixed;
+		top: 0;
+		left: 0;
+		z-index: 10002;
+		height: 60px;
+		background-color: #eaecf0;
+		transition: .25s ease-in-out;
+		box-shadow: 0 0 1px rgba(0, 0, 0, .3)
+	}
+
+	.wsactive .wsmenucontainer,
+	.wsactive .wsmobileheader,
+	.wsmenucontainer {
+		-webkit-transition: .25s ease-in-out;
+		-moz-transition: .25s ease-in-out;
+		-o-transition: .25s ease-in-out;
+		-ms-transition: .25s ease-in-out
+	}
+
+	.wsactive .wsmenucontainer,
+	.wsactive .wsmobileheader {
+		margin-left: 0;
+		transition: .25s ease-in-out
+	}
+
+	.wsmobileheader>.smllogo {
+		display: block;
+		width: 80px;
+		margin: 7px auto 0;
+		float: none;
+		padding-left: 0
+	}
+
+	.wsmobileheader .wssearch {
+		background-color: transparent;
+		z-index: 1000;
+		position: absolute;
+		top: 0;
+		right: 0;
+		padding: 18px 22px;
+		cursor: pointer
+	}
+
+	.wsmobileheader .wssearch i {
+		font-size: 18px;
+		color: #9196a0
+	}
+
+	.wsmobileheader .wssearchform {
+		display: none;
+		position: absolute;
+		width: 100%;
+		height: 50px;
+		line-height: 44px;
+		top: 0;
+		left: 0;
+		padding: 13px 15px;
+		cursor: default
+	}
+
+	.wsmobileheader .wssearch.wsopensearch {
+		background-color: #000;
+		left: 0;
+		right: auto;
+		width: 100%;
+		height: 60px
+	}
+
+	.wsmobileheader .wssearchform form {
+		width: calc((100% - 10px) - 45px);
+		display: block;
+		position: relative
+	}
+
+	.wsmobileheader .wssearchform form:before {
+		content: "\f002";
+		font-family: "Font Awesome 5 Free";
+		font-weight: 900;
+		left: 12px;
+		position: absolute;
+		top: 0;
+		color: #777;
+		height: 34px;
+		line-height: 36px;
+		font-size: 15px
+	}
+
+	.wsmobileheader .wssearchform input {
+		width: 100%;
+		height: 34px;
+		-webkit-border-radius: 2px;
+		-moz-border-radius: 2px;
+		border-radius: 2px;
+		border: 0 solid;
+		text-indent: 33px;
+		margin: 0;
+		line-height: 18px;
+		padding: 0;
+		display: block
+	}
+
+	.wsmobileheader .wssearch.wsopensearch i.wsclosesearch {
+		display: inline-block;
+		float: right;
+		font-size: 23px
+	}
+
+	.wsanimated-arrow {
+		position: relative;
+		left: 0;
+		top: 0;
+		z-index: 102;
+		-webkit-transition: .4s ease-in-out;
+		-moz-transition: .4s ease-in-out;
+		-o-transition: .4s ease-in-out;
+		-ms-transition: .4s ease-in-out;
+		transition: .4s ease-in-out;
+		cursor: pointer;
+		padding: 16px 35px 16px 0;
+		margin: 0 0 0 15px
+	}
+
+	.wsanimated-arrow span,
+	.wsanimated-arrow span:after,
+	.wsanimated-arrow span:before {
+		cursor: pointer;
+		height: 2px;
+		width: 17px;
+		background: #000;
+		position: absolute;
+		display: block;
+		content: '';
+		transition: .5s ease-in-out
+	}
+
+	.wsanimated-arrow span:before {
+		top: -7px;
+		width: 23px
+	}
+
+	.wsanimated-arrow span:after {
+		bottom: -7px;
+		width: 17px
+	}
+
+	.wsactive .wsanimated-arrow span {
+		background-color: transparent
+	}
+
+	.wsactive .wsanimated-arrow span:before,
+	.wsactive .wsanimated-arrow.active span:after {
+		top: 7px
+	}
+
+	.wsactive .wsanimated-arrow span:before {
+		transform: rotate(45deg);
+		-moz-transform: rotate(45deg);
+		-ms-transform: rotate(45deg);
+		-o-transform: rotate(45deg);
+		-webkit-transform: rotate(45deg);
+		bottom: 0
+	}
+
+	.wsactive .wsanimated-arrow span:after {
+		width: 23px;
+		transform: rotate(-45deg);
+		-moz-transform: rotate(-45deg);
+		-ms-transform: rotate(-45deg);
+		-o-transform: rotate(-45deg);
+		-webkit-transform: rotate(-45deg)
+	}
+
+	.wsmenu>.overlapblackbg {
+		right: 0;
+		width: calc(100% - 260px);
+		height: 100vh;
+		min-height: 100%;
+		position: fixed;
+		top: 0;
+		opacity: 0;
+		visibility: hidden;
+		background-color: rgba(0, 0, 0, .45);
+		cursor: pointer
+	}
+
+	.wsactive .wsmenu>.overlapblackbg {
+		opacity: 1;
+		visibility: visible;
+		-webkit-transition: opacity 1.5s ease-in-out;
+		-moz-transition: opacity 1.5s ease-in-out;
+		-ms-transition: opacity 1.5s ease-in-out;
+		-o-transition: opacity 1.5s ease-in-out
+	}
+
+	.wsmenucontainer {
+		transition: .25s ease-in-out
+	}
+
+	.wsactive .wsmenu {
+		overflow-y: scroll;
+		-webkit-overflow-scrolling: touch;
+		visibility: visible;
+		z-index: 1000;
+		top: 0
+	}
+
+	.wsactive .wsmenu>.wsmenu-list {
+		-webkit-transition: .25s ease-in-out;
+		-moz-transition: .25s ease-in-out;
+		-o-transition: .25s ease-in-out;
+		-ms-transition: .25s ease-in-out;
+		transition: .25s ease-in-out;
+		margin-left: 0
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsmenu-click {
+		border-left: 0 solid;
+		cursor: pointer;
+		display: block;
+		height: 35px;
+		position: absolute;
+		right: 0;
+		top: 0;
+		width: 49px;
+		z-index: 10
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsmenu-click>i {
+		display: block;
+		height: 8px;
+		width: 8px;
+		float: right;
+		transform: rotate(-225deg);
+		margin: 12px 21px 0 0
+	}
+
+	.wsmenu .wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>.wsmenu-click02 i:before,
+	.wsmenu .wsmenu-list>li>.wtsbrandmenu>.wsshoptabingwp>.wstabitem02>li>.wsmenu-click03 i:before,
+	.wsmenu>.wsmenu-list>li>.wsmenu-click>i:before {
+		content: "";
+		width: 100%;
+		height: 100%;
+		border-width: 1.5px 1.5px 0 0;
+		border-style: solid;
+		border-color: rgba(0, 0, 0, .8);
+		transition: .2s;
+		display: block;
+		transform-origin: 100% 0
+	}
+
+	.wsmenu>.wsmenu-list>li>ul.sub-menu {
+		border-radius: 0;
+		border: 0px solid #0096ff;
+	}
+
+	.wsmenu>.wsmenu-list>li>.wsmenu-click.ws-activearrow>i {
+		transform: rotate(-45deg);
+		margin-top: 17px
+	}
+
+	.wsmenu .wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>.wsmenu-click02 {
+		border-left: 0 solid #f3f3f3;
+		cursor: pointer;
+		display: block;
+		height: 40px;
+		position: absolute;
+		right: 0;
+		top: 0;
+		width: 45px;
+		z-index: 10;
+		background-color: transparent
+	}
+
+	.wsmenu .wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>.wsmenu-click02 i,
+	.wsmenu .wsmenu-list>li>.wtsbrandmenu>.wsshoptabingwp>.wstabitem02>li>.wsmenu-click03 i {
+		display: block;
+		height: 8px;
+		width: 8px;
+		float: right;
+		transform: rotate(-225deg);
+		margin: 17px 21px 0 0
+	}
+
+	.wsmenu .wsmenu-list>li>.wsshoptabing>.wsshopwp>.wstabitem>li>.wsmenu-click02.ws-activearrow02>i,
+	.wsmenu .wsmenu-list>li>.wtsbrandmenu>.wsshoptabingwp>.wstabitem02>li>.wsmenu-click03.ws-activearrow03>i {
+		transform: rotate(-45deg);
+		margin-top: 21px
+	}
+
+	.wsmenu .wsmenu-list>li>.wtsbrandmenu>.wsshoptabingwp>.wstabitem02>li>.wsmenu-click03 {
+		border-left: 1px solid #f3f3f3;
+		cursor: pointer;
+		display: block;
+		height: 45px;
+		position: absolute;
+		right: 0;
+		top: 0;
+		width: 49px;
+		z-index: 10;
+		background-color: #f3f3f3
+	}
+	.wsmenu>.wsmenu-list>li.has-children>a::after{
+		display: none;
+	}
+}
+
+@media only screen and (min-width:992px) and (max-width:1262px) {
+	.wsmenu>.wsmenu-list>li.wssearchbar {
+		width: 21%
+	}
+
+	.smllogo {
+		width: 7%
+	}
+}
+
+
+
+@media (max-width:1700px) {
+.tanks-menu-list > li > a {
+    gap: 6px;
+    padding: 18px 6px;
+	font-size: 16px;
+}
+}
+@media (max-width:1499px) {
+    .tanks-menu-list > li > a {
+        gap: 6px;
+        padding: 18px 6px;
+        font-size: 15px;
+    }
+	.list-inline a {
+    font-size: 14px;
+    color: #292e33;
+}
+.search-pill button {
+    padding: 12px 20px;
+}
+}
+
+
+@media (max-width:1499px) {
+.border-bottom{
+ display: none;
+}
+
+
+}
+
+@media (max-width: 991px) {
+  .header-call {
+    display: none;
+  }
+
+  .header-row {
+    gap: 16px;
+  }
+    .tanks-menu-list {
+        flex-direction: column;
+        align-items: flex-start;
+        background: #0096ff;
+        width: 100%;
+    }
+
+    .tanks-menu-list > li {
+        width: 100%;
+    }
+
+    .tanks-menu-list > li > a {
+        width: 100%;
+        padding: 14px 18px;
+    }
+
+    .submenu {
+        position: static;
+        box-shadow: none;
+        border-radius: 0;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        display: none;
+    }
+
+    .has-dropdown:hover > .submenu {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+
+}
